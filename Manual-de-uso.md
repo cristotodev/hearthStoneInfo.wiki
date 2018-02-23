@@ -127,3 +127,20 @@ Al asignarle un valor a la vida el campo nombre se deshabilita.
 Es un filtro el cuál le podemos agregar a los desplegable para que busque cartas con esa cantidad de maná específico.
 
 Al asignarle un valor al coste el campo nombre se deshabilita.
+
+# Panel de información (panel derecho)
+
+La parte inferior del panel de información va variando dependiendo de la opción en la cuál se encuentre el usuario.
+
+Dicho panel varia cuando seleccionamos las opciones: 
+
+- inicio (menú)
+- ver mazos (menú)
+- favoritos (menú)
+
+Además el panel de información muestra la información de la carta que el usuario seleccione y dispone de un desplegable  y un botón "Copiar a mazo" para indicar a que mazo desea enviar dicha carta seleccionada.
+
+- Los botones que nos encontraremos en el panel inferior que va variando son:
+- Añadir a favoritos: envia la carta que el usuario seleccionada a su lista de cartas favoritas.
+- Eliminar: elimina la carta seleccionada del mazo indicado.
+- Eliminar de favorito: elimina la carta seleccionada de la lista de favoritos.
