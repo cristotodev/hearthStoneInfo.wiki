@@ -140,7 +140,8 @@ Dicho panel varia cuando seleccionamos las opciones:
 
 Además el panel de información muestra la información de la carta que el usuario seleccione y dispone de un desplegable  y un botón "Copiar a mazo" para indicar a que mazo desea enviar dicha carta seleccionada.
 
-- Los botones que nos encontraremos en el panel inferior que va variando son:
+Los botones que nos encontraremos en el panel inferior que va variando son:
+
 - Añadir a favoritos: envia la carta que el usuario seleccionada a su lista de cartas favoritas.
 - Eliminar: elimina la carta seleccionada del mazo indicado.
 - Eliminar de favorito: elimina la carta seleccionada de la lista de favoritos.
