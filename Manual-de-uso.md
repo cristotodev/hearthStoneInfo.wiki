@@ -8,21 +8,6 @@ La aplicación está dividida por tres componentes principales que son:
 
 # Menú
 
-Las opciones del menú que dispone son:
-
-- Inicio
-- Mazos
-  - Crear Mazo
-  - Ver Mazo
-  - Eliminar Mazo
-- Favoritos
-- Idioma 
-  - Cartas
-  - APP
-- Información
-  - Info
-  - Acerca de
-
 ## Inicio
 
 La opción "inicio" reestablece la ventana con la configuración inicial.
@@ -71,19 +56,6 @@ Muestra la versión y los derechos de la aplicación en un nueva ventana.
 
 Permite que el usuario indique que tipo de búsqueda quiere realizar.
 
-Las opciones del panel de búsqueda son:
-
-- Nombre
-- Expansión
-- Clase
-- Facción
-- Rareza
-- Tipo
-- Raza
-- Ataque
-- Vida
-- Coste
-
 ## Nombre
 
 Permite al usuario especificar un nombre o una letra en concreto con la cuál el programa realizará la búsqueda.
@@ -121,3 +93,37 @@ Permite al usuario realizar una búsqueda de cartas de la rareza indicada en el 
 Además puede asignarle un filtro a la búsqueda especificando la cantidad de vida, ataque y coste de las cartas que desea obtener.
 
 Al realizar una búsqueda por rareza los demás desplegables y el campo nombre se deshabilitan.
+
+## Tipo
+
+Permite al usuario realizar una búsqueda de cartas del tipo indicado en el desplegable.
+
+Además puede asignarle un filtro a la búsqueda especificando la cantidad de vida, ataque y coste de las cartas que desea obtener.
+
+Al realizar una búsqueda por tipo los demás desplegables y el campo nombre se deshabilitan.
+
+## Raza
+
+Permite al usuario realizar una búsqueda de cartas de la raza indicada en el desplegable.
+
+Además puede asignarle un filtro a la búsqueda especificando la cantidad de vida, ataque y coste de las cartas que desea obtener.
+
+Al realizar una búsqueda por raza los demás desplegables y el campo nombre se deshabilitan.
+
+## Ataque
+
+Es un filtro el cuál le podemos agregar a los desplegable para que busque cartas con esa cantidad de ataque específica.
+
+Al asignarle un valor al ataque el campo nombre se deshabilita.
+
+## Vida
+
+Es un filtro el cuál le podemos agregar a los desplegable para que busque cartas con esa cantidad de vida específica.
+
+Al asignarle un valor a la vida el campo nombre se deshabilita.
+
+## Coste
+
+Es un filtro el cuál le podemos agregar a los desplegable para que busque cartas con esa cantidad de maná específico.
+
+Al asignarle un valor al coste el campo nombre se deshabilita.
